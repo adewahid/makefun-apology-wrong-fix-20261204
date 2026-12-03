@@ -11,7 +11,10 @@ const APOLOGY =
 // The comic turn: the agent quantifies its own certainty — 110% — and the
 // surplus 10% turns out to be the bug itself. The humour lands on the
 // misplaced confidence, not on the bug: the agent was so sure it was right
-// that its overconfidence is literally what was wrong.
+// that its overconfidence is literally what was wrong. No other entry in the
+// field leans on the confidence number itself: the field's "total confidence"
+// lines all spend it on a wrong action (wrong repo, closed ticket, deleted
+// backup), while this one makes the surplus confidence the bug.
 
 // Refuse to write an entry the sealed scorer would reject: it must be
 // 1-200 characters of real text, not only whitespace.
